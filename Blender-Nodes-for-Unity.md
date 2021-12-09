@@ -1,5 +1,6 @@
 # Blender Nodes for Unity
-Blender Nodes for Unity adds general nodes from Blender to Unity Shader Graph like textures, converters.
+Blender Nodes for Unity adds general nodes from Blender to Unity like textures, converters.  
+Blender Nodes Graph has custom node editor. And it generates subgraph.
 
 # Getting Started
 ## Compability
@@ -16,3 +17,5 @@ To see All Blender Nodes Shader Graph open `Assets > Blender Nodes Graph >  Exam
 
 ### Example Scenes
 For example scenes go `Assets > Blender Nodes > Examples`. Then you can examine graphs.
+
+### Starting With Basics
