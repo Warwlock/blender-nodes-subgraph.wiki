@@ -1,4 +1,4 @@
-# Input Node
+# Material Input Node
 ### Port Name
 In port name, you can only write letters and numbers (You can't write a number in start).
 
