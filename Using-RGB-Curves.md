@@ -14,5 +14,5 @@ When you change your animation curve channel, curve settings stay same in other 
 ![](https://github.com/Warwlock/blender-nodes-subgraph/blob/main/Images/rgbcurves_3.gif)
 
 ### Limitations!
-* Output color can be little bit different than orignial color. Because, it parses animation data to texture and samples output color from texture.  
+* Output color can be little bit different than original color. Because, it parses animation data to texture and samples output color from texture.  
 * Curve usage in Unity different than Blender. Sometimes it can be hard to set a specific curve setting in Unity Curves.  
