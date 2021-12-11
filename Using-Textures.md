@@ -16,3 +16,11 @@ In Image Texture Node, you should also connect `Image Texture` input to any `Tex
 
 ![](https://github.com/Warwlock/blender-nodes-subgraph/blob/main/Images/textureusage_4.PNG)  
 ![](https://github.com/Warwlock/blender-nodes-subgraph/blob/main/Images/textureusage_5.PNG)  
+
+## Limitations
+High calculation needed textures:  
+* Noise Texture  
+* Voronoi Texture  
+* Musgrave Texture  
+
+Those textures are procedurally generated textures. That's why using them too much and in high settings will result so much calculations in gpu side. So be careful while using those textures.
