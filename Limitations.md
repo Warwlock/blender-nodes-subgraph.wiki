@@ -14,3 +14,4 @@
 
 ## Unity Limitations
 * In Unity Version 2020.3, there is no Built-In support for Shader Graph.  
+* You can't use one subgraph for each vertex and fragment blocks in Shader Graph at the same time.
