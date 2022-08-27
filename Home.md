@@ -8,7 +8,8 @@ You will need Unity version 2020.3 and above.
 Example assets made in URP but package also works in HDRP.
 
 ## Installation
-Open `Window > Pacakge Manager` and search `Blender Nodes for Unity` in `My Assets` (If you didn't buy, you should first buy from Asset Store).  
+**Github**: Clone this repository and put in `Assets` folder. (P.S.: Only test purposes and non-commerical projects.)  
+**Asset Store:** Open `Window > Pacakge Manager` and search `Blender Nodes for Unity` in `My Assets` (Coming Soon on Asset Store).  
 Then import it.
 
 ## Example Assets
@@ -17,5 +18,3 @@ To see All Blender Nodes Shader Graph open `Assets > Blender Nodes Graph >  Exam
 
 ### Example Scenes
 For example scenes go `Assets > Blender Nodes > Examples`. Then you can examine graphs.
-
-### Starting With Basics
