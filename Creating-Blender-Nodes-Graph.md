@@ -13,3 +13,15 @@ Also don't use same name for Material Input and Material Output ports.
 ![](https://github.com/Warwlock/blender-nodes-subgraph/blob/main/Images/ctrlShiftClick_v2.gif)  
 
 Now, you can start create and use nodes.
+
+# Using Created Graph
+
+When you click generate button, there should be created two folders named Includes and Subgraph.  
+Now create a Shader Graph and a material with that Shader Graph.  
+
+Open Shader Graph. Then, under `Create Node > Blender Nodes Graph` find your graph name.  
+There could be underscore (_) in your graph name if your graph starts with number.  
+  
+Then, connect your subgraph sockets to desired locations.  
+
+![](https://github.com/Warwlock/blender-nodes-subgraph/blob/main/Images/importSubgraph_v2.gif)
