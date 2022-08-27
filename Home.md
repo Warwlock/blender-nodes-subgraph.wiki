@@ -8,7 +8,7 @@ You will need Unity version 2020.3 and above.
 Example assets made in URP but package also works in HDRP.
 
 ## Installation
-**Github**: Clone this repository and put in `Assets` folder. (P.S.: Only test purposes and non-commerical projects.)  
+**Github**: Clone this repository and put in `Assets` folder. (P.S.: Still in beta (pre-release))  
 **Asset Store:** Open `Window > Pacakge Manager` and search `Blender Nodes for Unity` in `My Assets` (Coming Soon on Asset Store).  
 Then import it.
 
