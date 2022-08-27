@@ -1,9 +1,12 @@
 # Create Blender Nodes Graph
-To create a graph right click in Project Window. Then `Create > Create Blender Nodes Graph`.  
+To create a graph right click in Project Window. Then `Create > Blender Nodes Graph`.  
 
-It will creates an empty graph. You must add Input and Output nodes. Otherwise when you click generate it won't work.  
-You can add and remove input and output ports to your graph. Just don't enter same name to input and output nodes.  
+![Creating Blender Nodes Graph](https://github.com/Warwlock/blender-nodes-subgraph/blob/main/Images/createGraph_v2.PNG)
 
-When your Input and Output nodes ready, you can start create nodes as you want.  
+It will creates a graph with two nodes: Material Input and Material Output.
+Now create some ports on Material Output, so you can use it with `Ctrl + Shift + Click` (Auto Connect) function.
+Also don't use same name for Material Input and Material Output ports.
 
-Some of nodes requires some setup before use. You can find those nodes on the right side.
+!["Ctrl + Shift + Click" Example](https://github.com/Warwlock/blender-nodes-subgraph/blob/main/Images/ctrlShiftClick_v2.gif)
+
+Now, you can start create and use nodes.
