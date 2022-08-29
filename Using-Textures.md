@@ -1,6 +1,6 @@
 # Texture Nodes
 ## All Textures
-All textures workflow same as like in Blender. But there is some more setup required in Unity.  
+All textures workflow same as like in Blender. Just connect sockets desired locations.
 
 ![](https://github.com/Warwlock/blender-nodes-subgraph/blob/main/Images/alltextures_v2.PNG)
 
